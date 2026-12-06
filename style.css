@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    width: 100%;
+    height: 100%;
+}
+.wrapper{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main-area{
+    width: 30vw;
+    background-color: rgb(29, 29, 29);
+    border-radius: 6px;
+    padding: 10px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#passwordInputArea{
+    padding: 50px 30px;
+}
+.passwordInputBox{
+    margin-top: 1.5%;
+    font-size: 1.5rem;
+    outline: none;
+    height: 6vh;
+    width: 18vw;
+    padding: 5px 15px;
+    color: white;
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.544);
+    border-radius: 4px;
+}
+#newPasswordText{
+    font-family: montserrat;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    color: white;
+    font-weight: 500;
+}
+#requirements{
+    font-family: montserrat;
+    color: white;
+    font-weight: 500;
+    font-size: 0.8rem;
+    margin-top: 15px;
+}
+#checkBoxes{
+    margin-top: 10px;
+    color: white;
+    font-family: sans-serif;
+    text-transform: lowercase;
+    font-size: 0.8rem;
+    font-weight: 600;
+    opacity: 0.8;
+    /* background-color: red; */
+}
+.circle{
+    margin-top: 10px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: white;
+}
+#firstBox{
+    display: flex;
+}
+#secBox{
+    display: flex;
+}
+#thirdBox{
+    display: flex;
+}
+#checkBoxes p{
+    margin-top: 12px;
+    margin-left: 10px;
+}
+.confirmPasswordArea{
+    margin-top: 4vh;
+}
+#confirmPasswdText{
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+}
+#confirmPasswordArea #confirmPasswdText{
+    margin-left: -10px;
+}
+.buttonArea{
+    margin-top: 10%;
+    margin-left: -5%;
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#createPasswdBtn{
+    background-color: #11ff00;
+    padding: 10px 50px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: 0px;
+}
+#firstBx{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+#secondBox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+#thirdBx{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.ri-check-fill{
+    color: black;
+    font-size: 1rem;
+}
+.ri-close-circle-line{
+    color: black;
+    font-size: 1.5rem;
+}

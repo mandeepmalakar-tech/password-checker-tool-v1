@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Checker</title>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="main-area">
+            <div id="passwordInputArea">
+                <p id="newPasswordText">New password</p>
+                <input type="password" class="passwordInputBox" id="passwordInputBox">
+                <div id="requiredBox">
+                    <p id="requirements">Your password must contain at least</p>
+                    <div id="checkBoxes">
+                        <div id="firstBox">
+                            <div class="circle" id="firstBx"></div>
+                            <p>10 characters</p>
+                        </div>
+                        <div id="secBox">
+                            <div class="circle" id="secondBox"></div>
+                            <p>1 letter</p>
+                        </div>
+                        <div id="thirdBox">
+                            <div class="circle" id="thirdBx"></div>
+                            <p>1 number or special character (example: #?!&)</p>
+                        </div>
+                        <div class="confirmPasswordArea">
+                            <p id="confirmPasswdText">Confirm new password</p>
+                            <input type="password"  class="passwordInputBox" id="confirmPasswdBox">   
+                        </div>
+                    </div>
+                    <div class="buttonArea">
+                        <button id="createPasswdBtn">Create Password</button>
+                    </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
